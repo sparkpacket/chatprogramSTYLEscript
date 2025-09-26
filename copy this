@@ -1,0 +1,36 @@
+/html
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title> </title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0b1a; 
+  --neon:#00ffd5; 
+  --muted:#9aa0c3;
+}
+html,body {
+  height:100%;
+  margin:0;
+  background:linear-gradient(180deg,#05050a 0%, #07102a 60%);
+  color:var(--muted);
+  font-family: 'Press Start 2P', monospace;
+}
+h1 {
+  color:var(--neon);
+  font-size:20px;
+  letter-spacing:2px;
+  margin:0;
+  text-shadow:0 0 8px rgba(0,255,213,0.14);
+  text-align:center;
+  padding-top:40px;
+}
+</style>
+</head>
+<body>
+  <h1>sparkpacket.github.io fancy mode script</h1>
+</body>
+</html>
